@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartBrowse AI</title>
+  <style>
+    body {
+      width: 330px;
+      padding: 18px;
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+    }
+
+    h2 {
+      color: #2563eb;
+    }
+
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      height: 90px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 12px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #result {
+      margin-top: 15px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <h2>🤖 SmartBrowse AI</h2>
+
+  <p>Your Free AI Browser Assistant</p>
+
+  <textarea id="command"
+    placeholder="Enter your browser instruction..."></textarea>
+
+  
+<button id="mic">🎙️ Speak Command</button>
+<button id="execute">🚀 Execute Task</button>
+
+
+  <div id="result"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
